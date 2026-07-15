@@ -1,0 +1,5 @@
+functions-framework
+requests
+pypdfium2
+Pillow
+Flask
